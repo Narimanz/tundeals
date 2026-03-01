@@ -1,0 +1,23 @@
+# Scraping
+playwright==1.41.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Base de données
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+
+# API
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.6.0
+
+# Tâches planifiées
+celery[redis]==5.3.6
+redis==5.0.1
+flower==2.0.1
+
+# Utilitaires
+python-dotenv==1.0.0
+httpx==0.26.0
+tenacity==8.2.3
